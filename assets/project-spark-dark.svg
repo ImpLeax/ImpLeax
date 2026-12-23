@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="128" viewBox="0 0 410 128" role="img" aria-label="Spark. Dating web app with real-time chat and location search. Main developer, team of three. Django, DRF, Channels, Redis, PostGIS, React">
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:14px;fill:#ffffff}.t{font-size:17px;font-weight:600}.m{font-size:13px;fill:#a0a0a0}</style>
+<rect x=".75" y=".75" width="408.5" height="126.5" rx="10" fill="none" stroke="#3a3a3a" stroke-width="1.2"/>
+<svg x="20" y="18" width="24" height="24" viewBox="0 0 24 24" fill="#ffffff"><path d="m12 20.703.343.667a.748.748 0 0 1-.686 0l-.003-.002-.007-.003-.025-.013a31.138 31.138 0 0 1-5.233-3.576C3.8 15.573 1 12.332 1 8.514v-.001C1 5.053 3.829 2.5 6.736 2.5 9.03 2.5 10.881 3.726 12 5.605 13.12 3.726 14.97 2.5 17.264 2.5 20.17 2.5 23 5.052 23 8.514c0 3.818-2.801 7.06-5.389 9.262a31.148 31.148 0 0 1-5.233 3.576l-.025.013-.007.003-.002.001ZM6.736 4C4.657 4 2.5 5.88 2.5 8.514c0 3.107 2.324 5.96 4.861 8.12a29.655 29.655 0 0 0 4.566 3.175l.073.041.073-.04c.271-.153.661-.38 1.13-.674.94-.588 2.19-1.441 3.436-2.502 2.537-2.16 4.861-5.013 4.861-8.12C21.5 5.88 19.343 4 17.264 4c-2.106 0-3.801 1.389-4.553 3.643a.751.751 0 0 1-1.422 0C10.537 5.389 8.841 4 6.736 4Z"/></svg>
+<text x="60" y="36" class="t">Spark</text>
+<text x="60" y="61">Dating web app with real-time chat and</text><text x="60" y="80">location search. Main developer, team of three</text>
+<text x="60" y="107" class="m">Django, DRF, Channels, Redis, PostGIS, React</text>
+</svg>

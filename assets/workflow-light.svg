@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="846" height="218" viewBox="0 0 846 218" role="img" aria-label="How I work with agents: I write the specification and approve the plan, Claude Code, Codex and opencode implement it, tests run, I review the result and send fixes back" style="--t:5s">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f0f0f0"/></linearGradient></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;fill:#111111}
+.n{font-size:13px;font-weight:600;text-anchor:middle} .m{font-size:13px;fill:#5f5f5f} .on{fill:#ffffff}
+.b{fill:#ffffff;stroke:#b5b5b5;stroke-width:1.2} .f{fill:#111111}
+.e{fill:none;stroke:#b5b5b5;stroke-width:1.2}
+.p{fill:none;stroke:#111111;stroke-width:2.4;stroke-linecap:round;stroke-dasharray:9 200;stroke-dashoffset:10;animation:f var(--t) linear infinite}
+@keyframes f{0%{stroke-dashoffset:10}22%,100%{stroke-dashoffset:-102}}
+@media (prefers-reduced-motion:reduce){.p{animation:none}}</style>
+<rect x=".75" y=".75" width="844.5" height="216.5" rx="12" fill="url(#g)" stroke="#d0d0d0" stroke-width="1.2"/>
+<path d="M144 94 H196" class="e"/><path d="M144 94 H196" class="p" pathLength="100" style="animation-delay:0s"/>
+<path d="M268 94 C306 94 306 44 344 44" class="e"/><path d="M268 94 C306 94 306 44 344 44" class="p" pathLength="100" style="animation-delay:0.7s"/>
+<path d="M482 44 C521 44 521 94 560 94" class="e"/><path d="M482 44 C521 44 521 94 560 94" class="p" pathLength="100" style="animation-delay:1.8s"/>
+<path d="M268 94 C306 94 306 94 344 94" class="e"/><path d="M268 94 C306 94 306 94 344 94" class="p" pathLength="100" style="animation-delay:0.7s"/>
+<path d="M482 94 C521 94 521 94 560 94" class="e"/><path d="M482 94 C521 94 521 94 560 94" class="p" pathLength="100" style="animation-delay:1.8s"/>
+<path d="M268 94 C306 94 306 144 344 144" class="e"/><path d="M268 94 C306 94 306 144 344 144" class="p" pathLength="100" style="animation-delay:0.7s"/>
+<path d="M482 144 C521 144 521 94 560 94" class="e"/><path d="M482 144 C521 144 521 94 560 94" class="p" pathLength="100" style="animation-delay:1.8s"/>
+<path d="M632 94 H690" class="e"/><path d="M632 94 H690" class="p" pathLength="100" style="animation-delay:2.6s"/>
+<path d="M752 110 V178 Q752 188 742 188 H423 Q413 188 413 178 V162" class="e" stroke-dasharray="4 4"/><path d="M752 110 V178 Q752 188 742 188 H423 Q413 188 413 178 V162" class="p" pathLength="100" style="animation-delay:3.4s"/>
+<rect x="32" y="78" width="112" height="32" rx="7" class="f"/><text x="88" y="98.5" class="n on">Specification</text>
+<rect x="196" y="78" width="72" height="32" rx="7" class="f"/><text x="232" y="98.5" class="n on">Plan</text>
+<rect x="344" y="28" width="138" height="32" rx="7" class="b"/><svg x="356" y="35.5" width="17" height="17" viewBox="0 0 24 24" fill="#111111" fill-rule="evenodd" color="#111111"><path clip-rule="evenodd" d="M20.998 10.949H24v3.102h-3v3.028h-1.487V20H18v-2.921h-1.487V20H15v-2.921H9V20H7.488v-2.921H6V20H4.487v-2.921H3V14.05H0V10.95h3V5h17.998v5.949zM6 10.949h1.488V8.102H6v2.847zm10.51 0H18V8.102h-1.49v2.847z"></path></svg><text x="424" y="48.5" class="n">Claude Code</text>
+<rect x="344" y="78" width="138" height="32" rx="7" class="b"/><svg x="356" y="85.5" width="17" height="17" viewBox="0 0 24 24" fill="#111111" fill-rule="evenodd" color="#111111"><path clip-rule="evenodd" d="M8.086.457a6.105 6.105 0 013.046-.415c1.333.153 2.521.72 3.564 1.7a.117.117 0 00.107.029c1.408-.346 2.762-.224 4.061.366l.063.03.154.076c1.357.703 2.33 1.77 2.918 3.198.278.679.418 1.388.421 2.126a5.655 5.655 0 01-.18 1.631.167.167 0 00.04.155 5.982 5.982 0 011.578 2.891c.385 1.901-.01 3.615-1.183 5.14l-.182.22a6.063 6.063 0 01-2.934 1.851.162.162 0 00-.108.102c-.255.736-.511 1.364-.987 1.992-1.199 1.582-2.962 2.462-4.948 2.451-1.583-.008-2.986-.587-4.21-1.736a.145.145 0 00-.14-.032c-.518.167-1.04.191-1.604.185a5.924 5.924 0 01-2.595-.622 6.058 6.058 0 01-2.146-1.781c-.203-.269-.404-.522-.551-.821a7.74 7.74 0 01-.495-1.283 6.11 6.11 0 01-.017-3.064.166.166 0 00.008-.074.115.115 0 00-.037-.064 5.958 5.958 0 01-1.38-2.202 5.196 5.196 0 01-.333-1.589 6.915 6.915 0 01.188-2.132c.45-1.484 1.309-2.648 2.577-3.493.282-.188.55-.334.802-.438.286-.12.573-.22.861-.304a.129.129 0 00.087-.087A6.016 6.016 0 015.635 2.31C6.315 1.464 7.132.846 8.086.457zm-.804 7.85a.848.848 0 00-1.473.842l1.694 2.965-1.688 2.848a.849.849 0 001.46.864l1.94-3.272a.849.849 0 00.007-.854l-1.94-3.393zm5.446 6.24a.849.849 0 000 1.695h4.848a.849.849 0 000-1.696h-4.848z"></path></svg><text x="424" y="98.5" class="n">Codex</text>
+<rect x="344" y="128" width="138" height="32" rx="7" class="b"/><svg x="356" y="135.5" width="17" height="17" viewBox="0 0 24 24" fill="#111111" fill-rule="evenodd" color="#111111"><path d="M16 6H8v12h8V6zm4 16H4V2h16v20z"></path></svg><text x="424" y="148.5" class="n">opencode</text>
+<rect x="560" y="78" width="72" height="32" rx="7" class="b"/><text x="596" y="98.5" class="n">Tests</text>
+<rect x="690" y="78" width="124" height="32" rx="7" class="f"/><text x="752" y="98.5" class="n on">Review</text>
+<text x="583" y="206" class="m" text-anchor="middle">fixes</text><text x="32" y="30" class="m">Filled: my decisions</text><text x="32" y="48" class="m">Outlined: agents and tests</text></svg>

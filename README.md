@@ -1,106 +1,47 @@
-# 🏄 ImpLeax
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="100%" alt="ImpLeax. Volodymyr Bondarchuk, Python backend, automation, AI engineering"></picture>
 
-Junior Backend Developer (Python/Django) and Software Engineering Student at KPI.
-
-<p align="left">
-  <a href="https://github.com/ImpLeax"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a><a href="https://t.me/impleax"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a><a href="mailto:bondarchukvolodymyr891@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/volodymyr-bondarchuk-157392432/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" alt="LinkedIn"></picture></a>
+  <a href="https://t.me/impleax"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-telegram-dark.svg"><img src="assets/link-telegram-light.svg" alt="Telegram"></picture></a>
+  <a href="mailto:bondarchukvolodymyr891@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg"><img src="assets/link-email-light.svg" alt="Email"></picture></a>
 </p>
 
----
+I build backends with Django and DRF, Telegram bots and automation tools, and add LLM features to applications. AI agents are part of my daily development, and the quality of the result is my responsibility.
 
-## 🚀 About Me
+## Tech stack
 
-I am an ambitious 3nd-year student at Igor Sikorsky Kyiv Polytechnic Institute (KPI), majoring in Software Engineering. I have 2 years of non-commercial development experience using Python.
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" alt="Python, Django, PostgreSQL, Redis, Docker, Linux, Nginx, Git, Postman, JavaScript, React, Tailwind CSS"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ai-dark.svg"><img src="assets/ai-light.svg" alt="Claude Code, Anthropic, OpenAI and ChatGPT, Codex, opencode, Ollama, Groq, Gemini, MCP"></picture></p>
 
-Currently, I specialize in building **Telegram bots** and **creating websites**, focusing on scalable server solutions, asynchronous programming, and application containerization. I have a deep understanding of architectural patterns, web security, and the full project deployment cycle.
+<p align="center">Also: DRF, asyncio, aiogram, SQLAlchemy, WebSocket, pytest, aiohttp, Playwright, BeautifulSoup</p>
 
----
+## Projects
 
-## 🛠️ Technical Skills
-
-### 💻 Language & Frameworks
-<p align="left">
-  <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python" />
-  <img src="https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
-  <img src="https://img.shields.io/badge/django%20rest-ff1709?style=for-the-badge&logo=django&logoColor=white" alt="DRF" />
-  <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+<p align="center">
+  <a href="https://github.com/ImpLeax/Spark"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-spark-dark.svg"><img src="assets/project-spark-light.svg" width="408" alt="Spark: dating web app with real-time chat and location search"></picture></a>
+  <a href="https://github.com/ImpLeax/WorkFlowCRM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-workflowcrm-dark.svg"><img src="assets/project-workflowcrm-light.svg" width="408" alt="WorkFlowCRM: CRM for a small business"></picture></a>
+  <a href="https://github.com/ImpLeax/AI-Assistant"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-ai-assistant-dark.svg"><img src="assets/project-ai-assistant-light.svg" width="408" alt="AI-Assistant: Telegram assistant with long-term memory"></picture></a>
+  <a href="https://github.com/ImpLeax/FixMyRideBot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-fixmyridebot-dark.svg"><img src="assets/project-fixmyridebot-light.svg" width="408" alt="FixMyRideBot: Telegram bot for a car service"></picture></a>
+  <a href="https://github.com/ImpLeax/LZT-Parser"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-lzt-parser-dark.svg"><img src="assets/project-lzt-parser-light.svg" width="408" alt="LZT-Parser: listing monitor with Telegram notifications"></picture></a>
+  <a href="https://github.com/ImpLeax/FunPay-Helper"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-funpay-helper-dark.svg"><img src="assets/project-funpay-helper-light.svg" width="408" alt="FunPay-Helper: marketplace automation"></picture></a>
 </p>
 
-### 🗄️ Databases & Caching
-<p align="left">
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
+**In private development:** a monitoring bot that collects listings from several sources, removes duplicates and scores them with local and cloud LLMs. Over 900 automated tests.
+
+## AI engineering and agentic workflow
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/workflow-dark.svg"><img src="assets/workflow-light.svg" width="100%" alt="I write the specification and approve the plan. Claude Code, Codex and opencode implement it. Tests run, I review the result and send fixes back."></picture>
+
+- I split work between several agents and set up their context, memory, custom skills, hooks and **MCP servers**
+- I integrate **LLMs** into applications: local models through Ollama, cloud models through APIs, validated structured responses, a model chosen to fit the task
+
+## Development metrics
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="408" alt="GitHub stats"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img src="assets/languages-light.svg" width="408" alt="Languages, average across pinned projects"></picture>
 </p>
 
-### 🔧 DevOps, Tools & Infrastructure
-<p align="left">
-  <img src="https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/totals-dark.svg"><img src="assets/totals-light.svg" width="100%" alt="Contributions in 12 months, streaks"></picture>
 
----
-
-## 🌟 Featured Projects
-
-### 🤖 Advanced Bot Development
-
-* **Smart AI Telegram Bot**
-    * **Description:** An intelligent conversational bot powered by cutting-edge AI models for fast and concise responses.
-    * **Key Features:** Long-term memory persistence in a PostgreSQL database, and an automated text-summarization engine for older messages to optimize the context window and minimize API token usage.
-    * **Stack:** `aiogram 3`, asynchronous SQLAlchemy (`asyncpg`), PostgreSQL, Docker, `docker-compose`.
-
-* **Enterprise Auto Service Management Ecosystem**
-    * **Description:** A highly complex Telegram automation system designed to manage workflow operations for a car service center.
-    * **Key Features:** Processes incoming customer orders, dynamically creates corresponding dedicated topics within the mechanics' team chat, tracks order statuses, automatically notifies clients upon completion, aggregates business statistics, and includes a comprehensive administrative control panel.
-    * **Stack:** Python, Asynchronous Programming, Database Management.
-
-* **Channel Membership & Broadcasting Bot**
-    * **Description:** A specialized utility bot to streamline community management and user onboarding.
-    * **Key Features:** Automates the verification and acceptance of join requests for Telegram channels alongside an integrated mass-messaging/broadcasting system.
-
-* **Audio Streaming Discord Bot**
-    * **Description:** An asynchronous bot built for high-quality audio playback directly inside Discord voice channels.
-    * **Key Features:** Features real-time music platform API integrations, playback queue management, and optimized stream data handling using `asyncio`.
-
-### 💻 Web & Backend Development
-
-* **Dating Platform Backend**
-    * **Description:** Complete server-side architecture design and RESTful API development for a modern dating platform.
-    * **Key Features:** Secure JWT authentication via http-only cookies, matching algorithms, and real-time chat functionality.
-    * **Stack:** Django, Django REST Framework (DRF), WebSockets.
-
-* **Business CRM System**
-    * **Description:** A secure workflow management platform featuring strict role-based access control, advanced data validation, and a PostgreSQL database. Fully containerized for rapid deployment on VPS environments.
-    * **Stack:** Django, PostgreSQL, Docker, Docker Compose.
-
----
-
-## 📊 GitHub Stats
-
-<p align="left">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ImpLeax&theme=radical" alt="GitHub Profile Details" />
-</p>
-<p align="left">
-  <img src="https://streak-stats.demolab.com/?user=ImpLeax&theme=radical" alt="GitHub Streak" />
-</p>
-
----
-
-## 🤝 Let's Connect!
-
-I'm always open to discussing new projects or interesting opportunities.
-
-* **GitHub: [My Profile](https://github.com/ImpLeax)**
-* **Telegram:** @impleax
-* **Email: bondarchukvolodymyr891@gmail.com**
-
-Language Proficiency:
-* Ukrainian: Native 
-* English: A2-B1 
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img src="assets/activity-light.svg" width="100%" alt="Contributions per week in the last 12 months"></picture>

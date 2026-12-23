@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="118" height="38" viewBox="0 0 118 38" role="img" aria-label="LinkedIn"><style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;fill:#ffffff}
+.n{font-size:13px;font-weight:600;text-anchor:middle} .m{font-size:13px;fill:#a0a0a0} .on{fill:#000000}
+.b{fill:#0d0d0d;stroke:#4a4a4a;stroke-width:1.2} .f{fill:#ffffff}
+.e{fill:none;stroke:#4a4a4a;stroke-width:1.2}
+.p{fill:none;stroke:#ffffff;stroke-width:2.4;stroke-linecap:round;stroke-dasharray:9 200;stroke-dashoffset:10;animation:f var(--t) linear infinite}
+@keyframes f{0%{stroke-dashoffset:10}22%,100%{stroke-dashoffset:-102}}
+@media (prefers-reduced-motion:reduce){.p{animation:none}}</style><rect x=".75" y=".75" width="116.5" height="36.5" rx="8" fill="#0d0d0d" stroke="#4a4a4a" stroke-width="1.2"/><rect x="16" y="11" width="16" height="16" rx="3" fill="#ffffff"/><text x="24" y="23.5" style="font-size:12px;font-weight:700;text-anchor:middle;fill:#000000">in</text><text x="72" y="24" class="n" style="font-size:14px">LinkedIn</text></svg>

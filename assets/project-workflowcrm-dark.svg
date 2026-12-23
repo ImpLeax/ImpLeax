@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="128" viewBox="0 0 410 128" role="img" aria-label="WorkFlowCRM. CRM for a small business: clients, suppliers, deals, tasks, profit and CSV import. Django, PostgreSQL, Docker">
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:14px;fill:#ffffff}.t{font-size:17px;font-weight:600}.m{font-size:13px;fill:#a0a0a0}</style>
+<rect x=".75" y=".75" width="408.5" height="126.5" rx="10" fill="none" stroke="#3a3a3a" stroke-width="1.2"/>
+<svg x="20" y="18" width="24" height="24" viewBox="0 0 24 24" fill="#ffffff"><path d="M7.25 6a.75.75 0 0 0-.75.75v7.5a.75.75 0 0 0 1.5 0v-7.5A.75.75 0 0 0 7.25 6ZM12 6a.75.75 0 0 0-.75.75v4.5a.75.75 0 0 0 1.5 0v-4.5A.75.75 0 0 0 12 6Zm4 .75a.75.75 0 0 1 1.5 0v9.5a.75.75 0 0 1-1.5 0v-9.5Z"/><path d="M3.75 2h16.5c.966 0 1.75.784 1.75 1.75v16.5A1.75 1.75 0 0 1 20.25 22H3.75A1.75 1.75 0 0 1 2 20.25V3.75C2 2.784 2.784 2 3.75 2ZM3.5 3.75v16.5c0 .138.112.25.25.25h16.5a.25.25 0 0 0 .25-.25V3.75a.25.25 0 0 0-.25-.25H3.75a.25.25 0 0 0-.25.25Z"/></svg>
+<text x="60" y="36" class="t">WorkFlowCRM</text>
+<text x="60" y="61">CRM for a small business: clients, suppliers,</text><text x="60" y="80">deals, tasks, profit and CSV import</text>
+<text x="60" y="107" class="m">Django, PostgreSQL, Docker</text>
+</svg>
